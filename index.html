@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>n8n front desk: missed calls, texts and web leads</title>
+<meta name="description" content="87-second recording of an n8n workflow that texts back missed calls and runs the intake in English and Spanish."><meta property="og:image" content="https://mikebillnova-create.github.io/n8n-front-desk-demo/still.jpg">
+<style>body{margin:0;background:#10131c;color:#e9edf5;font:17px/1.6 system-ui,sans-serif}main{max-width:1080px;margin:0 auto;padding:32px 20px 64px}h1{font-size:clamp(24px,4vw,34px);line-height:1.2;margin:0 0 20px}video{width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:#000}a{color:#8db4ff}ol,p{max-width:70ch}li{margin:4px 0}</style></head>
+<body><main><h1>n8n front desk: missed calls, texts and web leads</h1><video controls muted playsinline preload="metadata" poster="still.jpg" src="frontdesk-demo.mp4"></video>
+<p>The recording takes 87 seconds and has no sound. On the left you see n8n running the workflow. On the right are the texts as they arrive.</p>
+<p>What happens in the recording:</p>
+<ol>
+<li>A customer calls a plumbing company and nobody answers. The caller gets a text within seconds.</li>
+<li>"Our water heater burst" goes to the on-call tech right away, while the intake keeps running.</li>
+<li>The caller asks what it will cost. The workflow never gives a price and asks its question again.</li>
+<li>Address and name come in, and the summary goes to the owner and to a webhook.</li>
+<li>The same intake in Spanish.</li>
+<li>A web lead without the consent box gets no AI call. With the box ticked, the call starts.</li>
+<li>Twilio fails three times, and the on-call tech is told.</li>
+</ol>
+<p>Every run is tested against a live n8n (14 checks), including a repeated webhook, STOP, a gas smell (leave the building, call 911) and price questions halfway through the intake.</p>
+<p>Twilio and the voice agent are stand-ins in this recording. The company and the callers are made up. n8n ran locally in Docker, and the workflow file itself is not in this repository.</p>
+<p>Built by Mike Dufour, <a href="https://havendigital.co.uk">Haven Digital Ltd</a>. Need something like this? mike@havendigital.co.uk</p></main></body></html>

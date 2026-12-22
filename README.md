@@ -1,8 +1,8 @@
 # n8n front desk: missed calls, texts and web leads
 
-[![Watch the 87-second recording](still.jpg)](frontdesk-demo.mp4)
+[![Watch the 87-second recording](still.jpg)](https://mikebillnova-create.github.io/n8n-front-desk-demo/)
 
-**[Watch the recording (87 seconds, no sound)](frontdesk-demo.mp4)**. On the left you see n8n running the workflow. On the right are the texts as they arrive.
+**[Watch the recording (87 seconds, no sound)](https://mikebillnova-create.github.io/n8n-front-desk-demo/)**. On the left you see n8n running the workflow. On the right are the texts as they arrive.
 
 What happens in the recording:
 
