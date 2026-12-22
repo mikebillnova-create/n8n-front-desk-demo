@@ -1,8 +1,8 @@
 # n8n front desk: missed calls, texts and web leads
 
-[![Watch the 90-second recording](still.jpg)](frontdesk-demo.mp4)
+[![Watch the 87-second recording](still.jpg)](frontdesk-demo.mp4)
 
-**[Watch the recording (90 seconds, no sound)](frontdesk-demo.mp4)**. On the left you see n8n running the workflow. On the right are the texts as they arrive.
+**[Watch the recording (87 seconds, no sound)](frontdesk-demo.mp4)**. On the left you see n8n running the workflow. On the right are the texts as they arrive.
 
 What happens in the recording:
 
@@ -16,6 +16,6 @@ What happens in the recording:
 
 Every run is tested against a live n8n (14 checks), including a repeated webhook, STOP, a gas smell (leave the building, call 911) and price questions halfway through the intake.
 
-Twilio and the voice agent are stand-ins in this recording. The company and the callers are made up.
+Twilio and the voice agent are stand-ins in this recording. The company and the callers are made up. n8n ran locally in Docker, and the workflow file itself is not in this repository.
 
 Built by Mike Dufour, [Haven Digital Ltd](https://havendigital.co.uk). Need something like this? mike@havendigital.co.uk
